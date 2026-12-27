@@ -66,3 +66,11 @@ Mã Kotlin/Gradle được trích từ phản hồi Google AI Studio. Gradle wra
 Cài APK bản AI Studio lên LDPlayer-1, thử Tiếng Việt, Đễ, Hết đoạn văn: có nhập một từ sai có chủ ý, hoàn thành bài và thấy màn hình kết quả cùng danh sách từ sai. Nhập tự động quá nhanh cũng làm rơi ký tự; số WPM trong ảnh không đại diện tốc độ gõ thực tế. Chưa kiểm thử đầy đủ các chế độ, bộ gõ Telex/VNI hay thiết bị thật.
 
 ![Kết quả bản AI Studio trên LDPlayer](images/10-aistudio-ldplayer-ketqua.png)
+
+## 8. Build lại tại repo và đẩy Git
+
+Sau khi chép bản AI Studio vào repo và bổ sung version catalog, chạy `gradlew.bat assembleDebug testDebugUnitTest` tại gốc repo: BUILD SUCCESSFUL (41 tác vụ). Đã đẩy nhánh `main` lên GitHub, bao gồm commit bản AI Studio và cấu hình bỏ qua cache Kotlin.
+
+![Git push thành công](images/11-git-push.png)
+
+![Build và unit test tại repo](images/12-build-repo.png)
