@@ -1,0 +1,38 @@
+# Nhật ký thực hiện ứng dụng GoNhanh
+
+Sinh viên: Đàm Ngọc Sơn, MSSV K235480106061, lớp K59KTP.K01.
+
+## 1. Ý tưởng và yêu cầu
+
+GoNhanh là ứng dụng luyện gõ tiếng Việt và tiếng Anh, hoạt động offline. Người dùng chọn ngôn ngữ, độ khó và chế độ; kết quả gồm tốc độ, độ chính xác và lịch sử. Yêu cầu chi tiết và prompt cuối được lưu tại [prompt.md](prompt.md).
+
+Ảnh dưới đây là nội dung prompt mở lại trong dự án, không phải ảnh cuộc trao đổi ban đầu:
+
+![Nội dung prompt](images/01-prompt.png)
+
+![Nội dung prompt - phần 2](images/02-prompt.png)
+
+![Nội dung prompt - phần 3](images/03-prompt.png)
+
+Ảnh prompt trong cuộc hội thoại Claude ban đầu:
+
+![Prompt goc - phan 1](images/01-hoithoai.png)
+
+![Prompt goc - phan 2](images/02-hoithoai.png)
+
+![Prompt goc - phan 3](images/03-hoithoai.png)
+
+## 2. Sinh mã nguồn
+
+Nhật ký ban đầu ghi mã nguồn hiện có được sinh bằng Claude. Ngày 27/12/2026, prompt trên (đã lược dòng thông tin tác giả) được gửi tới Google AI Studio để yêu cầu sinh mã; chưa thay thế mã hiện có bằng kết quả đó.
+
+## 3. GitHub và lấy mã về
+
+Ngày 27/12/2026 đã clone repo công khai https://github.com/damngocson05/bt2_phattrienungdung vào thư mục riêng. Lúc kiểm tra, nhánh main chỉ có README của commit khởi tạo; mã GoNhanh đang ở thư mục cục bộ riêng và chưa được đưa lên repo.
+
+## 4. Biên dịch và chạy thử
+
+Ngày 27/12/2026, mở GoNhanh trong Android Studio và chạy `.\gradlew.bat assembleDebug testDebugUnitTest --console=plain`: BUILD SUCCESSFUL, 41 tác vụ thực hiện. APK debug ở `app/build/outputs/apk/debug/app-debug.apk`.
+![Kết quả build và kiểm thử](images/04-build-test.png)
+
+Khi chạy thử, cần kiểm tra hai ngôn ngữ, các độ khó và chế độ, gõ Telex/VNI, dán văn bản, kết quả, lịch sử, kỷ lục và xoay màn hình. Ghi phiên bản Android, lỗi và cách sửa kèm ảnh chụp thật; không dùng ảnh giả cho các bước chưa thực hiện.
