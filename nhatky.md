@@ -36,3 +36,15 @@ Ngày 27/12/2026, mở GoNhanh trong Android Studio và chạy `.\gradlew.bat as
 ![Kết quả build và kiểm thử](images/04-build-test.png)
 
 Khi chạy thử, cần kiểm tra hai ngôn ngữ, các độ khó và chế độ, gõ Telex/VNI, dán văn bản, kết quả, lịch sử, kỷ lục và xoay màn hình. Ghi phiên bản Android, lỗi và cách sửa kèm ảnh chụp thật; không dùng ảnh giả cho các bước chưa thực hiện.
+
+## 5. Chạy thử trên máy ảo LDPlayer-1
+
+Ngày 27/12/2026, cài APK debug vào LDPlayer-1 và mở ứng dụng. Đã thử English, Dễ, 60 giây: nhập đúng và cố ý sai một từ; ứng dụng tô màu, cập nhật tốc độ và độ chính xác, hiện kết quả khi hết giờ và lưu vào lịch sử, kỷ lục. Chỉ số 3 WPM là kết quả thử chức năng có thời gian chờ, không phản ánh tốc độ gõ thực tế.
+
+Chưa kiểm tra tiếng Việt, Telex/VNI, các độ khó và chế độ khác, xoay màn hình hoặc thiết bị thật.
+
+![GoNhanh trên LDPlayer-1 - trang chủ](images/05-gonhanh-trang-chu.png)
+
+![GoNhanh trên LDPlayer-1 - luyện gõ](images/06-gonhanh-luyen-go.png)
+
+![GoNhanh trên LDPlayer-1 - kết quả kiểm thử](images/07-gonhanh-ket-qua.png)
