@@ -24,7 +24,7 @@ GoNhanh là ứng dụng luyện gõ tiếng Việt và tiếng Anh, hoạt đ�
 
 ## 2. Sinh mã nguồn
 
-Nhật ký ban đầu ghi mã nguồn hiện có được sinh bằng Claude. Ngày 27/12/2026, prompt trên (đã lược dòng thông tin tác giả) được gửi tới Google AI Studio để yêu cầu sinh mã; chưa thay thế mã hiện có bằng kết quả đó.
+Nhật ký ban đầu ghi mã nguồn hiện có được sinh bằng Claude. Ngày 27/12/2026, prompt trên (đã lược dòng thông tin tác giả) được gửi tới Google AI Studio để yêu cầu sinh mã; sau kiểm thử đã đưa bản AI Studio vào repo; bản Claude trước đó vẫn có trong lịch sử Git.
 
 ## 3. GitHub và lấy mã về
 
@@ -48,3 +48,21 @@ Chưa kiểm tra tiếng Việt, Telex/VNI, các độ khó và chế độ khá
 ![GoNhanh trên LDPlayer-1 - luyện gõ](images/06-gonhanh-luyen-go.png)
 
 ![GoNhanh trên LDPlayer-1 - kết quả kiểm thử](images/07-gonhanh-ket-qua.png)
+
+## 6. Bổ sung minh chứng AI Studio và Git
+
+Google AI Studio đã trả về mã Kotlin cho GoNhanh từ prompt đã lược thông tin tác giả. Bản sinh ra được trích xuất vào một dự án riêng để kiểm tra.
+
+![Google AI Studio trả mã](images/08-aistudio-sinh-code.png)
+
+![Git pull --ff-only](images/09-git-pull.png)
+
+Các ảnh ở mục 5 ghi nhận bản GoNhanh trước đó, không phải bản trích xuất từ AI Studio. AI Studio cũng sinh README riêng; thông tin tác giả được bổ sung từ README hiện có.
+
+## 7. Kiểm thử và hoàn thiện bản AI Studio
+
+Mã Kotlin/Gradle được trích từ phản hồi Google AI Studio. Gradle wrapper lấy từ repo. Kiểm thử đơn vị ban đầu có 4 lỗi trong 13 bài vì chỉ số xử lý cụm NFD trong VietnameseNormalizer; đã sửa thủ công độ dài cụm từ 4 thành 3 và bỏ biến không dùng. Sau sửa, dự án riêng build assembleDebug và testDebugUnitTest thành công, 13 bài kiểm thử đạt.
+
+Cài APK bản AI Studio lên LDPlayer-1, thử Tiếng Việt, Đễ, Hết đoạn văn: có nhập một từ sai có chủ ý, hoàn thành bài và thấy màn hình kết quả cùng danh sách từ sai. Nhập tự động quá nhanh cũng làm rơi ký tự; số WPM trong ảnh không đại diện tốc độ gõ thực tế. Chưa kiểm thử đầy đủ các chế độ, bộ gõ Telex/VNI hay thiết bị thật.
+
+![Kết quả bản AI Studio trên LDPlayer](images/10-aistudio-ldplayer-ketqua.png)
